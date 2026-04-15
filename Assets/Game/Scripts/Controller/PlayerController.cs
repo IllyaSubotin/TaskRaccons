@@ -6,8 +6,6 @@ public class PlayerController : MonoBehaviour
 {
     [Header("Movement Settings")]
     [SerializeField] private float _moveLimit = 6f;
-    [SerializeField] private float _moveSpeed = 1f;
-    [SerializeField] private float _sensitivity = 0.01f;
     
     
     private LaunchService _launch = new LaunchService();
